@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Tracks">
+  <rect width="256" height="256" rx="48" fill="#fff7f2"/>
+  <rect x="48" y="40" width="160" height="160" rx="14" fill="none" stroke="#ff5500" stroke-width="18"/>
+  <path d="M148 70v76.5a28 28 0 1 1-18-26.2V70h18Z" fill="#ff5500"/>
+  <path d="M148 70c24 0 41 10 52 24" fill="none" stroke="#ff5500" stroke-linecap="round" stroke-width="16"/>
+</svg>

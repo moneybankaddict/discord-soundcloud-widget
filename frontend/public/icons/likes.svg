@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Likes">
+  <rect width="256" height="256" rx="48" fill="#fff7f2"/>
+  <rect x="48" y="40" width="160" height="160" rx="14" fill="none" stroke="#ff5500" stroke-width="18"/>
+  <path d="M128 166s-54-30.6-54-70.4C74 75.2 89.8 62 107.4 62c10.4 0 17.2 5 20.6 9.2C131.4 67 138.2 62 148.6 62 166.2 62 182 75.2 182 95.6 182 135.4 128 166 128 166Z" fill="none" stroke="#ff5500" stroke-linejoin="round" stroke-width="16"/>
+</svg>

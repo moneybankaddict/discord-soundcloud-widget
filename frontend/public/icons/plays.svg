@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Plays">
+  <rect width="256" height="256" rx="48" fill="#fff7f2"/>
+  <rect x="48" y="40" width="160" height="160" rx="14" fill="none" stroke="#ff5500" stroke-width="18"/>
+  <path d="M82 130c0-37 18.5-62 46-62s46 25 46 62" fill="none" stroke="#ff5500" stroke-linecap="round" stroke-width="16"/>
+  <rect x="68" y="122" width="30" height="54" rx="15" fill="#ff5500"/>
+  <rect x="158" y="122" width="30" height="54" rx="15" fill="#ff5500"/>
+</svg>
